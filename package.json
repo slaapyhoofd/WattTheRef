@@ -36,7 +36,7 @@
         "@prisma/adapter-better-sqlite3": "^7.3.0",
         "@prisma/client": "^7.3.0",
         "@types/node": "^25.0.10",
-        "better-sqlite3": "^12.6.2",
+        "better-sqlite3": "^12.9.0",
         "dotenv": "^17.2.3",
         "telegraf": "^4.16.3",
         "typescript": "^5.9.3"
